@@ -1,5 +1,7 @@
 # VertixHub — Curated Niche Directory, Job Board & Micro-Tools
 
+[**Visit live website ↗**](https://vertix-niche-directory.vercel.app)
+
 3-in-1 curated directory, fractional executive job board, and SEO micro-tool hub built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**.
 
 ## Key Features
